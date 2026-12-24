@@ -12,7 +12,10 @@ I'm passionate about cybersecurity and love tackling complex challenges through 
 
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/KimMatthews02/threat-hunting-scenario-tor/blob/main/README.md)**
 
- 
+ ## ☁️ Cloud Security and Infrastructure Labs
+
+- **[Azure Static Website Hosting with Blob Storage](https://github.com/KimMatthews02/Static_Hosting_Lab01)**
+
 <hr/>
 
 ## 🤳 Connect With Me
